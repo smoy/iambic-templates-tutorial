@@ -3,7 +3,7 @@ included_accounts:
   - iambic-tutorial-aws-dev
 identifier: import-sensor
 properties:
-  description: '2026-12-05T05:00:21.045265'
+  description: '2026-12-05T16:00:20.603725'
   assume_role_policy_document:
     statement:
       - action: sts:AssumeRole
